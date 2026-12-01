@@ -14,7 +14,7 @@
 | Module / File | Description | Author / Provenance |
 | :--- | :--- | :--- |
 | **`elevator_fsm/Lift.vhd`** | Core elevator Finite State Machine controller | **Harry Rogers** (Original Design) |
-| **`elevator_fsm/Lift_tb.vhd`** | Comprehensive behavioral testbench for elevator FSM | **Harry Rogers** (Original Design) |
+| **`elevator_fsm/Lift_tb.vhd`** | Behavioural testbench for elevator FSM | **Harry Rogers** (Original Design) |
 | **`elevator_fsm/Queue.vhd`** | Synchronous button event request register queue | **Harry Rogers** (Original Design) |
 | **`elevator_fsm/doors_but_better.vhd`** | Timed door actuation controller with safety pause | **Harry Rogers** (Original Design) |
 | **`display_drivers/bin2hex.vhd`** | 4-bit binary to 7-segment hex display decoder | **Harry Rogers** (Original Design) |
@@ -23,8 +23,8 @@
 | **`arithmetic_units/Sub4.vhd`** | 4-bit dedicated binary subtractor | **Harry Rogers** (Original Design) |
 | **`arithmetic_units/full_adder_vhdl_code.vhd`** | Structural 1-bit full adder primitive | **Harry Rogers** (Original Design) |
 | **`sequential_logic/clock_div1.vhd`** | Integer clock prescaler divider (50 MHz to 1 Hz) | **Harry Rogers** (Original Design) |
-| **`sequential_logic/CounterTB.vhd`** | Behavioral testbench for binary counter | **Harry Rogers** (Original Design) |
-| **`sequential_logic/test_bench.vhd`** | Behavioral testbench for shift register | **Harry Rogers** (Original Design) |
+| **`sequential_logic/CounterTB.vhd`** | Behavioural testbench for binary counter | **Harry Rogers** (Original Design) |
+| **`sequential_logic/test_bench.vhd`** | Behavioural testbench for shift register | **Harry Rogers** (Original Design) |
 | **`arithmetic_units/Adder_Sub.vhd`** | Ripple-carry adder/subtractor | **Chris Knight** (University Lab Reference) |
 | **`sequential_logic/Counter.vhd`** | 2-bit synchronous binary up-counter | **Chris Knight** (University Lab Reference) |
 | **`sequential_logic/ShiftReg1.vhd`** | 4-bit parallel-in serial-out shift register | **Chris Knight** (University Lab Reference) |
@@ -86,7 +86,7 @@ vhdl-digital-systems/
 
 ### Compiling in Intel Quartus Prime
 1. Open **Intel Quartus Prime** (Lite or Standard Edition).
-2. Create a project targeting your FPGA device (e.g. Altera / Intel Cyclone II, Cyclone IV, or DE2-115 development board).
+2. Create a project targeting your FPGA device (e.g. Intel DE0-Nano Cyclone IV development board).
 3. Add the required `.vhd` files from `elevator_fsm/`, `arithmetic_units/`, or `sequential_logic/`.
 4. Run **Analysis & Synthesis** (`Ctrl + K`).
 
